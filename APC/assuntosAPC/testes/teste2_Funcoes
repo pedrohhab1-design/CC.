@@ -1,0 +1,14 @@
+# calcular seno, cosseno e tangente
+
+import math
+
+a = float(input("Digite um ângulo: "))
+
+ang = math.radians(a)
+
+sen = math.sin(ang)
+cos = math.cos(ang)
+tan = math.tan(ang)
+
+print (f"o seno é: {sen :.1f}, o cosseno é:{cos :.1f} e a tangente é:{tan :.1f}")
+

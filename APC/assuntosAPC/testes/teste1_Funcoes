@@ -1,0 +1,8 @@
+#sortear dado
+
+import random
+
+a = random.randrange(1, 7) # gera um numero inteiro entre 1 e 6 (7-1)
+print(a)
+
+random.randint(1, 6)

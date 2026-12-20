@@ -1,0 +1,5 @@
+
+
+from Funções import soma as s
+
+print(s(2,3))

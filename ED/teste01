@@ -1,0 +1,10 @@
+
+
+vetor = [0,1,2,34,2,4,32,4,3,2]
+
+def busca_seq(num,vet):
+	for i in vet:
+		
+		
+	
+
